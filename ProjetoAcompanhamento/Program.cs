@@ -22,6 +22,7 @@ options.UseMySql(connectionString, ServerVersion.AutoDetect(connectionString)));
 
 //Registro de Injeções de dependência:
 builder.Services.AddScoped<ILivroRepository, LivroRepository>();
+builder.Services.AddScoped<ICategoriaRepository, CategoriaRepository>();
 
 var app = builder.Build();
 
