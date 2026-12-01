@@ -25,7 +25,6 @@ C:\Users\020.720092\source\repos\ProjetoAcompanhamento\ProjetoAcompanhamento\obj
 C:\Users\020.720092\source\repos\ProjetoAcompanhamento\ProjetoAcompanhamento\obj\Debug\net10.0\staticwebassets.development.json
 C:\Users\020.720092\source\repos\ProjetoAcompanhamento\ProjetoAcompanhamento\obj\Debug\net10.0\staticwebassets.build.endpoints.json
 C:\Users\020.720092\source\repos\ProjetoAcompanhamento\ProjetoAcompanhamento\obj\Debug\net10.0\swae.build.ex.cache
-C:\Users\020.720092\source\repos\ProjetoAcompanhamento\ProjetoAcompanhamento\obj\Debug\net10.0\staticwebassets.upToDateCheck.txt
 C:\Users\020.720092\source\repos\ProjetoAcompanhamento\ProjetoAcompanhamento\obj\Debug\net10.0\ProjetoA.0738A251.Up2Date
 C:\Users\020.720092\source\repos\ProjetoAcompanhamento\ProjetoAcompanhamento\obj\Debug\net10.0\ProjetoAcompanhamento.dll
 C:\Users\020.720092\source\repos\ProjetoAcompanhamento\ProjetoAcompanhamento\obj\Debug\net10.0\refint\ProjetoAcompanhamento.dll
