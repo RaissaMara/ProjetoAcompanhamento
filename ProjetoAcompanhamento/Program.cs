@@ -1,6 +1,7 @@
 using Microsoft.EntityFrameworkCore;
 using ProjetoAcompanhamento.Data;
 using ProjetoAcompanhamento.Repositories;
+using ProjetoAcompanhamento.Services;
 
 var builder = WebApplication.CreateBuilder(args);
 
@@ -23,6 +24,9 @@ options.UseMySql(connectionString, ServerVersion.AutoDetect(connectionString)));
 //Registro de Injeções de dependência:
 builder.Services.AddScoped<ILivroRepository, LivroRepository>();
 builder.Services.AddScoped<ICategoriaRepository, CategoriaRepository>();
+
+//Registro dos Serviços
+builder.Services.AddScoped<ILivroService, LivroService>();
 
 var app = builder.Build();
 

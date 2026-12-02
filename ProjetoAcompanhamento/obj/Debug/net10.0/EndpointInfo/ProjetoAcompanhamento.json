@@ -5,6 +5,18 @@
     "version": "1.0"
   },
   "paths": {
+    "/api/Categorias": {
+      "get": {
+        "tags": [
+          "Categorias"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
     "/api/Livros": {
       "get": {
         "tags": [
@@ -44,6 +56,9 @@
   },
   "components": { },
   "tags": [
+    {
+      "name": "Categorias"
+    },
     {
       "name": "Livros"
     }

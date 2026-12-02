@@ -1,5 +1,15 @@
 [
   {
+    "ContainingType": "ProjetoAcompanhamento.Controllers.CategoriasController",
+    "Method": "Get",
+    "RelativePath": "api/Categorias",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
     "ContainingType": "ProjetoAcompanhamento.Controllers.LivrosController",
     "Method": "Get",
     "RelativePath": "api/Livros",

@@ -1,0 +1,49 @@
+﻿using ProjetoAcompanhamento.DTOs;
+using ProjetoAcompanhamento.Models;
+using ProjetoAcompanhamento.Repositories;
+
+namespace ProjetoAcompanhamento.Services
+{
+    public class LivroService : ILivroService
+    {
+        private readonly ILivroRepository _repository;
+        public LivroService(ILivroRepository repository)
+        {
+            _repository = repository;
+        }
+
+        public async Task<List<Livro>>ListarTodos()
+        {
+           await _repository.ListarTodos();
+        }
+
+        public async Task Criar(LivroDTO livroDto)
+        {
+            if (livrosDto.AnoPublicacao > DateTime.Now.Year)
+            {
+                throw new Exception("Não é possivel cadastrar livros do futuro");
+
+                var livro = new Livro
+                {
+                    Titulo = livroDto.Titulo,
+                    Autor = livroDto.Autor,
+                    AnoPublicacao = livroDto.AnoPublicacao,
+                    CategoriaId = livroDto.CategoriaId
+                };
+
+                await _repository.Adicionar(Livro);
+
+            }
+        }
+
+        Task<IEnumerable<LivroDTO>> ILivroService.ListarTodos()
+        {
+            throw new NotImplementedException();
+        }
+
+        public Task Criar(LivroDTO livroDto)
+        {
+            throw new NotImplementedException();
+        }
+    }
+}

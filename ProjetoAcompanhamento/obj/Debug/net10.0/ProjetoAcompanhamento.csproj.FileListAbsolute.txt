@@ -123,3 +123,8 @@ C:\Users\020.720092\source\repos\ProjetoAcompanhamento\ProjetoAcompanhamento\obj
 C:\Users\020.720092\source\repos\ProjetoAcompanhamento\ProjetoAcompanhamento\bin\Debug\net10.0\Swashbuckle.AspNetCore.Swagger.dll
 C:\Users\020.720092\source\repos\ProjetoAcompanhamento\ProjetoAcompanhamento\bin\Debug\net10.0\Swashbuckle.AspNetCore.SwaggerGen.dll
 C:\Users\020.720092\source\repos\ProjetoAcompanhamento\ProjetoAcompanhamento\bin\Debug\net10.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\Users\020.720092\source\repos\ProjetoAcompanhamento\ProjetoAcompanhamento\obj\Debug\net10.0\HotReload\Microsoft.NET.Sdk.BlazorWeb.HotReload.lib.module.js
+C:\Users\020.720092\source\repos\ProjetoAcompanhamento\ProjetoAcompanhamento\obj\Debug\net10.0\HotReload\Microsoft.NET.Sdk.BlazorWeb.HotReload.BrowserTools.js
+C:\Users\020.720092\source\repos\ProjetoAcompanhamento\ProjetoAcompanhamento\obj\Debug\net10.0\HotReload\Microsoft.NET.Sdk.BlazorWeb.HotReload.BrowserTools.Config.js
+C:\Users\020.720092\source\repos\ProjetoAcompanhamento\ProjetoAcompanhamento\obj\Debug\net10.0\HotReload\browser-tools-key.public.json
+C:\Users\020.720092\source\repos\ProjetoAcompanhamento\ProjetoAcompanhamento\obj\Debug\net10.0\HotReload\browser-tools-key.private.json
