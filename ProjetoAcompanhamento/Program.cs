@@ -5,7 +5,7 @@ using ProjetoAcompanhamento.Services;
 using System.Text;
 using Microsoft.AspNetCore.Authentication.JwtBearer; // biblioteca JWT 
 using Microsoft.IdentityModel.Tokens;
-using Microsoft.OpenApi; 
+using Microsoft.OpenApi.Models; 
 
 
 var builder = WebApplication.CreateBuilder(args);
@@ -13,9 +13,6 @@ var builder = WebApplication.CreateBuilder(args);
 // Add services to the container.
 
 builder.Services.AddControllers();
-// Learn more about configuring OpenAPI at https://aka.ms/aspnet/openapi
-builder.Services.AddOpenApi();
-
 // Para o swagger : Adicione antesdo builder,Builder Build()
 builder.Services.AddEndpointsApiExplorer();
 builder.Services.AddSwaggerGen();
@@ -67,24 +64,22 @@ builder.Services.AddSwaggerGen(c =>
         {
             new OpenApiSecurityScheme
             {
-                Reference = new OpenApiSchemaReference
+                Reference = new OpenApiReference
                 {
                     Type = ReferenceType.SecurityScheme,
                     Id = "Bearer"
                 } //Define a chave do dicionario
             },
-            new string[] {}
+            Array.Empty<string>()
         }
-
+    });
 });
-    
 
 var app = builder.Build();
 
 // Configure the HTTP request pipeline.
 if (app.Environment.IsDevelopment())
 {
-    app.MapOpenApi();
     app.UseSwagger();
     app.UseSwaggerUI();
 }

@@ -1,4 +1,5 @@
-﻿using Microsoft.AspNetCore.Http;
+﻿using Microsoft.AspNetCore.Authorization;
+using Microsoft.AspNetCore.Http;
 using Microsoft.AspNetCore.Mvc;
 using ProjetoAcompanhamento.DTOs;
 using ProjetoAcompanhamento.Services;
@@ -21,6 +22,7 @@ namespace ProjetoAcompanhamento.Controllers
         [HttpGet]
         public async Task<IActionResult> Get() => Ok(await _service.ListarTodos());
 
+        [Authorize]
         [HttpPost]
         public async Task<IActionResult> Post(LivroDTO livroDto)
             {
