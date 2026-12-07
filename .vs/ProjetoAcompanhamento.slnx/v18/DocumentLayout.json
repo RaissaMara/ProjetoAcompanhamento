@@ -7,8 +7,8 @@
       "RelativeMoniker": "D:0:0:{8C7B2095-02BD-31A7-0F0D-29C84BE093CF}|ProjetoAcompanhamento\\ProjetoAcompanhamento.csproj|solutionrelative:projetoacompanhamento\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{8C7B2095-02BD-31A7-0F0D-29C84BE093CF}|ProjetoAcompanhamento\\ProjetoAcompanhamento.csproj|c:\\users\\020.720092\\source\\repos\\projetoacompanhamento\\projetoacompanhamento\\dtos\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{8C7B2095-02BD-31A7-0F0D-29C84BE093CF}|ProjetoAcompanhamento\\ProjetoAcompanhamento.csproj|solutionrelative:projetoacompanhamento\\dtos\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{8C7B2095-02BD-31A7-0F0D-29C84BE093CF}|ProjetoAcompanhamento\\ProjetoAcompanhamento.csproj|c:\\users\\020.720092\\source\\repos\\projetoacompanhamento\\projetoacompanhamento\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{8C7B2095-02BD-31A7-0F0D-29C84BE093CF}|ProjetoAcompanhamento\\ProjetoAcompanhamento.csproj|solutionrelative:projetoacompanhamento\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{8C7B2095-02BD-31A7-0F0D-29C84BE093CF}|ProjetoAcompanhamento\\ProjetoAcompanhamento.csproj|c:\\users\\020.720092\\source\\repos\\projetoacompanhamento\\projetoacompanhamento\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -17,10 +17,6 @@
     {
       "AbsoluteMoniker": "D:0:0:{8C7B2095-02BD-31A7-0F0D-29C84BE093CF}|ProjetoAcompanhamento\\ProjetoAcompanhamento.csproj|c:\\users\\020.720092\\source\\repos\\projetoacompanhamento\\projetoacompanhamento\\controllers\\livroscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{8C7B2095-02BD-31A7-0F0D-29C84BE093CF}|ProjetoAcompanhamento\\ProjetoAcompanhamento.csproj|solutionrelative:projetoacompanhamento\\controllers\\livroscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{8C7B2095-02BD-31A7-0F0D-29C84BE093CF}|ProjetoAcompanhamento\\ProjetoAcompanhamento.csproj|c:\\users\\020.720092\\source\\repos\\projetoacompanhamento\\projetoacompanhamento\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
-      "RelativeMoniker": "D:0:0:{8C7B2095-02BD-31A7-0F0D-29C84BE093CF}|ProjetoAcompanhamento\\ProjetoAcompanhamento.csproj|solutionrelative:projetoacompanhamento\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
     }
   ],
   "DocumentGroupContainers": [
@@ -30,11 +26,40 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 4,
+          "SelectedChildIndex": 1,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 2,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\Users\\020.720092\\source\\repos\\ProjetoAcompanhamento\\ProjetoAcompanhamento\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "ProjetoAcompanhamento\\Controllers\\AuthController.cs",
+              "ToolTip": "C:\\Users\\020.720092\\source\\repos\\ProjetoAcompanhamento\\ProjetoAcompanhamento\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "ProjetoAcompanhamento\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACgAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-03T16:20:17.485Z",
+              "IsPinned": true,
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\020.720092\\source\\repos\\ProjetoAcompanhamento\\ProjetoAcompanhamento\\Program.cs",
+              "RelativeDocumentMoniker": "ProjetoAcompanhamento\\Program.cs",
+              "ToolTip": "C:\\Users\\020.720092\\source\\repos\\ProjetoAcompanhamento\\ProjetoAcompanhamento\\Program.cs",
+              "RelativeToolTip": "ProjetoAcompanhamento\\Program.cs",
+              "ViewState": "AgIAADkAAAAAAAAAAAAAAFIAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-03T15:50:38.463Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
               "Title": "appsettings.json",
               "DocumentMoniker": "C:\\Users\\020.720092\\source\\repos\\ProjetoAcompanhamento\\ProjetoAcompanhamento\\appsettings.json",
               "RelativeDocumentMoniker": "ProjetoAcompanhamento\\appsettings.json",
@@ -54,51 +79,9 @@
               "RelativeDocumentMoniker": "ProjetoAcompanhamento\\Controllers\\LivrosController.cs",
               "ToolTip": "C:\\Users\\020.720092\\source\\repos\\ProjetoAcompanhamento\\ProjetoAcompanhamento\\Controllers\\LivrosController.cs",
               "RelativeToolTip": "ProjetoAcompanhamento\\Controllers\\LivrosController.cs",
-              "ViewState": "AgIAAAYAAAAAAAAAAAAAABgAAAATAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAASAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-03T16:47:36.129Z",
-              "EditorCaption": "",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "AuthController.cs",
-              "DocumentMoniker": "C:\\Users\\020.720092\\source\\repos\\ProjetoAcompanhamento\\ProjetoAcompanhamento\\Controllers\\AuthController.cs",
-              "RelativeDocumentMoniker": "ProjetoAcompanhamento\\Controllers\\AuthController.cs",
-              "ToolTip": "C:\\Users\\020.720092\\source\\repos\\ProjetoAcompanhamento\\ProjetoAcompanhamento\\Controllers\\AuthController.cs",
-              "RelativeToolTip": "ProjetoAcompanhamento\\Controllers\\AuthController.cs",
-              "ViewState": "AgIAABoAAAAAAAAAAAAwwCgAAAA9AAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-03T16:20:17.485Z",
-              "EditorCaption": "",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "LoginDTO.cs",
-              "DocumentMoniker": "C:\\Users\\020.720092\\source\\repos\\ProjetoAcompanhamento\\ProjetoAcompanhamento\\DTOs\\LoginDTO.cs",
-              "RelativeDocumentMoniker": "ProjetoAcompanhamento\\DTOs\\LoginDTO.cs",
-              "ToolTip": "C:\\Users\\020.720092\\source\\repos\\ProjetoAcompanhamento\\ProjetoAcompanhamento\\DTOs\\LoginDTO.cs",
-              "RelativeToolTip": "ProjetoAcompanhamento\\DTOs\\LoginDTO.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAA5AAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-03T16:16:42.096Z",
-              "EditorCaption": "",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\020.720092\\source\\repos\\ProjetoAcompanhamento\\ProjetoAcompanhamento\\Program.cs",
-              "RelativeDocumentMoniker": "ProjetoAcompanhamento\\Program.cs",
-              "ToolTip": "C:\\Users\\020.720092\\source\\repos\\ProjetoAcompanhamento\\ProjetoAcompanhamento\\Program.cs",
-              "RelativeToolTip": "ProjetoAcompanhamento\\Program.cs",
-              "ViewState": "AgIAADAAAAAAAAAAAAAtwDgAAAAdAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-03T15:50:38.463Z",
               "EditorCaption": "",
               "OwnerCaption": "%2"
             }
