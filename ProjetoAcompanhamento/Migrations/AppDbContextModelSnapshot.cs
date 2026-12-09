@@ -69,6 +69,27 @@ namespace ProjetoAcompanhamento.Migrations
                     b.ToTable("Livros");
                 });
 
+            modelBuilder.Entity("ProjetoAcompanhamento.Models.Usuario", b =>
+                {
+                    b.Property<int>("Id")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("int");
+
+                    MySqlPropertyBuilderExtensions.UseMySqlIdentityColumn(b.Property<int>("Id"));
+
+                    b.Property<string>("NomeUsuario")
+                        .IsRequired()
+                        .HasColumnType("longtext");
+
+                    b.Property<string>("Senha")
+                        .IsRequired()
+                        .HasColumnType("longtext");
+
+                    b.HasKey("Id");
+
+                    b.ToTable("Usuarios");
+                });
+
             modelBuilder.Entity("ProjetoAcompanhamento.Models.Livro", b =>
                 {
                     b.HasOne("ProjetoAcompanhamento.Models.Categoria", "Categoria")
