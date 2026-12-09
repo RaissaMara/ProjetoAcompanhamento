@@ -86,6 +86,10 @@ if (app.Environment.IsDevelopment())
 
 app.UseHttpsRedirection();
 
+app.UseStaticFiles(); // Habilita o uso de arquivos estáticos (como imagens, CSS, JS) na aplicação
+
+app.UseDefaultFiles(); // Habilita o uso de arquivos padrão (como index.html) na aplicação
+
 app.UseAuthentication(); // Adiciona a autenticação antes da autorização
 
 app.UseAuthorization();

@@ -1,10 +1,38 @@
-﻿<!DOCTYPE html>
-<html>
+<!DOCTYPE html>
+<html lang="pt-br">
 <head>
-    <meta charset="utf-8" />
-    <title></title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
 </head>
 <body>
 
+    <h1>Painel da Biblioteca</h1>
+    <h2>Cadastrar Novo Livro</h2>
+    <div>
+        <label for="inputToken">Auth JWT:</label>
+        <input   type="text" id="inputToken" placeholder="coloque seu Token aqui">
+        <br><br>
+        <button>Cadastrar Livro</button>
+    </div>
+<br><br>
+    <section>
+    <button>Atualizar Livros</button>
+
+        <table border="1">
+        <thead>
+            <tr>
+                <th>ID</th>
+                <th>Titulo</th>
+                <th>Autor</th>
+            </tr> 
+        </thead>
+            <tbody id="tabelaCorpo">
+
+            </tbody>
+         </table>
+    </section>
+
+    <script src="app.js"></script>
 </body>
 </html>

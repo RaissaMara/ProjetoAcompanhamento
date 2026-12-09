@@ -1,0 +1,4 @@
+wwwroot\app.js
+wwwroot\index.html
+C:\Users\020.720092\source\repos\ProjetoAcompanhamento\ProjetoAcompanhamento\wwwroot\app.js
+C:\Users\020.720092\source\repos\ProjetoAcompanhamento\ProjetoAcompanhamento\wwwroot\index.html
