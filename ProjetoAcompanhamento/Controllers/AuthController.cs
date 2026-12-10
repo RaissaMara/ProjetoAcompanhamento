@@ -7,6 +7,7 @@ using System.IdentityModel.Tokens.Jwt;
 using System.Security.Claims;
 using System.Text;
 
+
 namespace ProjetoAcompanhamento.Controllers
 {
     [Route("api/[controller]")]
@@ -23,14 +24,14 @@ namespace ProjetoAcompanhamento.Controllers
         [HttpPost("login")]
         public IActionResult Login([FromBody] LoginDTO login)
         {
-            if (login.Usuario == "admin" && login.Senha == "123456")
+            if (login.NomeUsuario == "admin" && login.Senha == "123456")
             {
                 var key = Encoding.ASCII.GetBytes(_configuration["Jwt:Key"]);
                 var tokenDescripitior = new SecurityTokenDescriptor
                 {
                     Subject = new ClaimsIdentity(new[]
                     {
-                        new Claim(ClaimTypes.Name,login.Usuario),
+                        new Claim(ClaimTypes.Name,login.NomeUsuario),
                         new Claim(ClaimTypes.Role,"Administrador"),
                     }),
 
