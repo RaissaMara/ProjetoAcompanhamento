@@ -3,6 +3,7 @@ using Microsoft.AspNetCore.Mvc;
 using Microsoft.EntityFrameworkCore.Query.Internal;
 using Microsoft.IdentityModel.Tokens;
 using ProjetoAcompanhamento.DTOs;
+using ProjetoAcompanhamento.Services;
 using System.IdentityModel.Tokens.Jwt;
 using System.Security.Claims;
 using System.Text;
@@ -14,46 +15,39 @@ namespace ProjetoAcompanhamento.Controllers
     [ApiController]
     public class AuthController : ControllerBase
     {
-        private readonly IConfiguration _configuration;
-
-        public AuthController(IConfiguration configuration)
+        private readonly IAuthService _authService;
+        public AuthController(IAuthService authService)
         {
-            _configuration = configuration;
+            _authService = authService;
+        }
+
+        [HttpPost("registrar")]
+        public async Task<IActionResult> Registrar([FromBody] LoginDTO dto) 
+        {
+            try
+            {
+                await _authService.Registrar(dto);
+                return Ok(new { mensagem = "Usuário registrado com sucesso!" });
+
+            }
+            catch (Exception ex)
+            {
+                return BadRequest(new { erro = ex.Message});
+            }
         }
 
         [HttpPost("login")]
-        public IActionResult Login([FromBody] LoginDTO login)
+        public async Task<IActionResult> Login([FromBody] LoginDTO dto)
         {
-            if (login.NomeUsuario == "admin" && login.Senha == "123456")
+            try
             {
-                var key = Encoding.ASCII.GetBytes(_configuration["Jwt:Key"]);
-                var tokenDescripitior = new SecurityTokenDescriptor
-                {
-                    Subject = new ClaimsIdentity(new[]
-                    {
-                        new Claim(ClaimTypes.Name,login.NomeUsuario),
-                        new Claim(ClaimTypes.Role,"Administrador"),
-                    }),
-
-                    Expires = DateTime.UtcNow.AddHours(2),
-                    SigningCredentials = new SigningCredentials(new SymmetricSecurityKey(key),
-                    SecurityAlgorithms.HmacSha256Signature),
-                    Issuer = _configuration["Jwt:Issuer"],
-                    Audience = _configuration["Jwt:Audience"]
-                };
-
-                var tokenHandler = new JwtSecurityTokenHandler();
-                var token = tokenHandler.CreateToken(tokenDescripitior);
-                
-                return Ok(new
-                {
-                    token = tokenHandler.WriteToken(token), mensagem = "Login realizado com sucesso!"
-                });
+                var token = await _authService.Login(dto);
+                return Ok(new { token, usuario = dto.NomeUsuario });
             }
-            return Unauthorized(new 
+            catch (UnauthorizedAccessException ex)
             {
-                erro = "Usuário ou Senha incorretos" 
-            });
+                return BadRequest(new { erro = ex.Message });
+            }
         }
     }
 }

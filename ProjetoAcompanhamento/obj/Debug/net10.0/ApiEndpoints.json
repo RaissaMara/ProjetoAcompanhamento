@@ -8,7 +8,23 @@
     "Order": 0,
     "Parameters": [
       {
-        "Name": "login",
+        "Name": "dto",
+        "Type": "ProjetoAcompanhamento.DTOs.LoginDTO",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ProjetoAcompanhamento.Controllers.AuthController",
+    "Method": "Registrar",
+    "RelativePath": "api/Auth/registrar",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dto",
         "Type": "ProjetoAcompanhamento.DTOs.LoginDTO",
         "IsRequired": true
       }
