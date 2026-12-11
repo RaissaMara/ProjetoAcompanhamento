@@ -32,7 +32,7 @@ namespace ProjetoAcompanhamento.Controllers
             }
             catch (Exception ex)
             {
-                return BadRequest(new { erro = ex.Message});
+                return BadRequest(new {erro = ex.Message});
             }
         }
 
@@ -46,7 +46,7 @@ namespace ProjetoAcompanhamento.Controllers
             }
             catch (UnauthorizedAccessException ex)
             {
-                return BadRequest(new { erro = ex.Message });
+                return Unauthorized(new {erro = ex.Message});
             }
         }
     }

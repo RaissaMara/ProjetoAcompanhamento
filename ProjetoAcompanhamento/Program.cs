@@ -30,6 +30,10 @@ builder.Services.AddScoped<ICategoriaRepository, CategoriaRepository>();
 //Registro dos Serviços
 builder.Services.AddScoped<ILivroService, LivroService>();
 
+//Registro do Usuario
+builder.Services.AddScoped<IUsuarioRepository, UsuarioRepository>();
+builder.Services.AddScoped<IAuthService, AuthService>();
+
 //Configuração do JWT
 var key = Encoding.ASCII.GetBytes(builder.Configuration["Jwt:Key"]);
 builder.Services.AddAuthentication(JwtBearerDefaults.AuthenticationScheme)

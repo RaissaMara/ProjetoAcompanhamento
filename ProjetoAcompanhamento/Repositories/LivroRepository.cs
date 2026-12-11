@@ -14,12 +14,10 @@ namespace ProjetoAcompanhamento.Repositories
             _context = context;
         }
         
-        //Retornar todos os livros do banco com onome da categoria ao inves do ID
+        //Retornar todos os livros do banco com o nome da categoria ao inves do ID
         public async Task<IEnumerable<Livro>> ListarTodos()
         {
-            return await _context.Livros
-                .Include(l => l.Categoria)
-                .ToListAsync();
+            return await _context.Livros.ToListAsync();
         }
         //Salvar no banco
         public async Task Adicionar(Livro livro)

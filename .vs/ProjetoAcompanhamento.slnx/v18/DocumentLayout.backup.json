@@ -3,12 +3,8 @@
   "WorkspaceRootPath": "C:\\Users\\020.720092\\source\\repos\\ProjetoAcompanhamento\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{8C7B2095-02BD-31A7-0F0D-29C84BE093CF}|ProjetoAcompanhamento\\ProjetoAcompanhamento.csproj|c:\\users\\020.720092\\source\\repos\\projetoacompanhamento\\projetoacompanhamento\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{8C7B2095-02BD-31A7-0F0D-29C84BE093CF}|ProjetoAcompanhamento\\ProjetoAcompanhamento.csproj|solutionrelative:projetoacompanhamento\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{8C7B2095-02BD-31A7-0F0D-29C84BE093CF}|ProjetoAcompanhamento\\ProjetoAcompanhamento.csproj|c:\\users\\020.720092\\source\\repos\\projetoacompanhamento\\projetoacompanhamento\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{8C7B2095-02BD-31A7-0F0D-29C84BE093CF}|ProjetoAcompanhamento\\ProjetoAcompanhamento.csproj|solutionrelative:projetoacompanhamento\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{8C7B2095-02BD-31A7-0F0D-29C84BE093CF}|ProjetoAcompanhamento\\ProjetoAcompanhamento.csproj|c:\\users\\020.720092\\source\\repos\\projetoacompanhamento\\projetoacompanhamento\\wwwroot\\menu.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8C7B2095-02BD-31A7-0F0D-29C84BE093CF}|ProjetoAcompanhamento\\ProjetoAcompanhamento.csproj|solutionrelative:projetoacompanhamento\\wwwroot\\menu.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{8C7B2095-02BD-31A7-0F0D-29C84BE093CF}|ProjetoAcompanhamento\\ProjetoAcompanhamento.csproj|c:\\users\\020.720092\\source\\repos\\projetoacompanhamento\\projetoacompanhamento\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -22,17 +18,17 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 2,
+          "SelectedChildIndex": 1,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 1,
               "Title": "Program.cs",
               "DocumentMoniker": "C:\\Users\\020.720092\\source\\repos\\ProjetoAcompanhamento\\ProjetoAcompanhamento\\Program.cs",
               "RelativeDocumentMoniker": "ProjetoAcompanhamento\\Program.cs",
               "ToolTip": "C:\\Users\\020.720092\\source\\repos\\ProjetoAcompanhamento\\ProjetoAcompanhamento\\Program.cs",
               "RelativeToolTip": "ProjetoAcompanhamento\\Program.cs",
-              "ViewState": "AgIAAB4AAAAAAAAAAAAAAB4AAAA6AAAAAAAAAA==",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAACIAAAA4AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-09T14:29:51.357Z",
               "IsPinned": true,
@@ -41,29 +37,15 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "AuthService.cs",
-              "DocumentMoniker": "C:\\Users\\020.720092\\source\\repos\\ProjetoAcompanhamento\\ProjetoAcompanhamento\\Services\\AuthService.cs",
-              "RelativeDocumentMoniker": "ProjetoAcompanhamento\\Services\\AuthService.cs",
-              "ToolTip": "C:\\Users\\020.720092\\source\\repos\\ProjetoAcompanhamento\\ProjetoAcompanhamento\\Services\\AuthService.cs",
-              "RelativeToolTip": "ProjetoAcompanhamento\\Services\\AuthService.cs",
-              "ViewState": "AgIAAA8AAAAAAAAAAAAowAwAAAAFAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-10T14:42:22.836Z",
-              "EditorCaption": "",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "AuthController.cs",
-              "DocumentMoniker": "C:\\Users\\020.720092\\source\\repos\\ProjetoAcompanhamento\\ProjetoAcompanhamento\\Controllers\\AuthController.cs",
-              "RelativeDocumentMoniker": "ProjetoAcompanhamento\\Controllers\\AuthController.cs",
-              "ToolTip": "C:\\Users\\020.720092\\source\\repos\\ProjetoAcompanhamento\\ProjetoAcompanhamento\\Controllers\\AuthController.cs",
-              "RelativeToolTip": "ProjetoAcompanhamento\\Controllers\\AuthController.cs",
-              "ViewState": "AgIAABwAAAAAAAAAAAAAACQAAAAJAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-10T14:27:18.85Z",
+              "Title": "menu.html",
+              "DocumentMoniker": "C:\\Users\\020.720092\\source\\repos\\ProjetoAcompanhamento\\ProjetoAcompanhamento\\wwwroot\\menu.html",
+              "RelativeDocumentMoniker": "ProjetoAcompanhamento\\wwwroot\\menu.html",
+              "ToolTip": "C:\\Users\\020.720092\\source\\repos\\ProjetoAcompanhamento\\ProjetoAcompanhamento\\wwwroot\\menu.html",
+              "RelativeToolTip": "ProjetoAcompanhamento\\wwwroot\\menu.html",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2026-12-11T13:58:56.258Z",
               "EditorCaption": "",
               "OwnerCaption": "%2"
             }

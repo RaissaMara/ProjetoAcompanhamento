@@ -12,19 +12,10 @@ namespace ProjetoAcompanhamento.Services
             _repository = repository;
         }
 
-        public async Task<IEnumerable<LivroDTO>> ListarTodos()
-        {
-            var livros = await _repository.ListarTodos();
+        public async Task<IEnumerable<Livro>> ListarTodos()=>
+        await _repository.ListarTodos();
 
-            return livros.Select(livro => new LivroDTO
-            {
-                Titulo = livro.Titulo,
-                Autor = livro.Autor,
-                AnoPublicacao = livro.AnoPublicacao,
-                CategoriaId = livro.CategoriaId
-            });
-        }
-
+           
         public async Task Criar(LivroDTO livroDto)
         {
             if (livroDto.AnoPublicacao > DateTime.Now.Year)

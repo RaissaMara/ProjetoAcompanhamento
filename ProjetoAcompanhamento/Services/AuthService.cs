@@ -34,6 +34,7 @@ namespace ProjetoAcompanhamento.Services
 
             };
             novoUsuario.Senha = _passwordHasher.HashPassword(novoUsuario, dto.Senha);
+            await _repository.Adicionar(novoUsuario);
         }
 
         public async Task<string> Login(LoginDTO dto) // Implementation for registration logic
